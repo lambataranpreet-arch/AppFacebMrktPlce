@@ -1,0 +1,8 @@
+streamlit==1.37.1
+Pillow==10.4.0
+numpy==1.26.4
+pytesseract==0.3.13
+requests==2.32.3
+# Optional for AI assist (image classification). If unavailable, app still works.
+torch>=2.2.0
+torchvision>=0.17.0
